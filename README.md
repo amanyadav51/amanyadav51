@@ -55,13 +55,13 @@
 
 <div align="center">
 
-[![Shift Timing Trainer](https://github-readme-stats.vercel.app/api/pin/?username=amanyadav51&repo=shift-timing-trainer&theme=tokyonight&hide_border=true)](https://github.com/amanyadav51/shift-timing-trainer)
+[![Shift Timing Trainer](https://github-readme-stats.vercel.app/api/pin/?username=amanyadav51&repo=shift-timing-trainer&theme=tokyonight&hide_border=true)](https://github.com/amanyadav51/shift-timing-trainer)  [![Typing Speed Arena](https://github-readme-stats.vercel.app/api/pin/?username=amanyadav51&repo=typing-speed-arena&theme=tokyonight&hide_border=true)](https://github.com/amanyadav51/typing-speed-arena)
 
 </div>
 
 ### 🏎️ [Shift Timing Trainer](https://github.com/amanyadav51/shift-timing-trainer)
 An open-source drag-racing shift timing trainer. Watch the RPM sweep, hit **SHIFT** in the perfect zone, and build your streak — pure HTML/CSS/JS, no dependencies.
-**▶️ [Play it live](https://amanyadav51.github.io/shift-timing-trainer/)**
+**▶️ [Play it live](https://amanyadav51.github.io/shift-timing-trainer/)** <h3>⌨️ <a href="https://github.com/amanyadav51/typing-speed-arena">Typing Speed Arena</a></h3> An open-source typing speed test by 4eva Games — measure your WPM and accuracy in 30 or 60 seconds, pure HTML/CSS/JS, no dependencies. <br><strong>▶️ <a href="https://amanyadav51.github.io/typing-speed-arena/">Play it live</a></strong>
 
 ### 🎮 Shift Legends — by 4eva Games
 A portrait drag-racing game against AI opponents: launch control, perfect-moment gear shifts across 8 gears, 20 levels, 12 cars, tuning and a full paint shop. Built with Three.js. *(In development — submitted for publishing review.)*
