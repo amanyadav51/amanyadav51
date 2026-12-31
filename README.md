@@ -1,6 +1,6 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Aman%20Yadav&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BCA%20Student%20%C2%B7%20AI%20%26%20ML%20Enthusiast%20%C2%B7%20Indie%20Game%20Developer&descAlignY=58&descSize=16)
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Aman%20Yadav&fontSize=60&animation=fadeIn&fontAlignY=38&desc=BCA%20Student%20-%20AI%20and%20ML%20Enthusiast%20-%20Indie%20Game%20Developer&descAlignY=58&descSize=16)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=36BCF7&center=true&vCenter=true&width=560&lines=BCA+Student;AI+%26+ML+Enthusiast;Indie+Game+Developer;Founder%2C+4eva+Games)](https://github.com/amanyadav51)
 
@@ -103,6 +103,6 @@ A portrait drag-racing game against AI opponents: launch control, perfect-moment
 
 ⭐ *Building in public, one project at a time.*
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer)
+![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer)
 
 </div>
