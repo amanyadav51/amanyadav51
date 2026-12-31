@@ -1,16 +1,108 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**amanyadav51/amanyadav51** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Aman%20Yadav&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BCA%20Student%20%C2%B7%20AI%20%26%20ML%20Enthusiast%20%C2%B7%20Indie%20Game%20Developer&descAlignY=58&descSize=16)
 
-Here are some ideas to get you started:
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=36BCF7&center=true&vCenter=true&width=560&lines=BCA+Student;AI+%26+ML+Enthusiast;Indie+Game+Developer;Founder%2C+4eva+Games)](https://github.com/amanyadav51)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Profile views](https://komarev.com/ghpvc/?username=amanyadav51&label=Profile%20views&color=0e75b6&style=flat)
+![GitHub followers](https://img.shields.io/github/followers/amanyadav51?label=Followers&style=social)
+![GitHub stars](https://img.shields.io/github/stars/amanyadav51?label=Stars&style=social)
+
+**Founder of 4eva Games** — building browser games and open-source tools from Greater Noida, India 🇮🇳
+
+</div>
+
+---
+
+## 🚀 About Me
+
+- 🎓 BCA student exploring **AI & Machine Learning**
+- 🎮 Indie game developer — creator of **Shift Legends**, a portrait drag-racing game built with Three.js (20 levels, perfect-shift gameplay, car tuning & paint shop)
+- 🛠️ I build small, useful open-source tools and browser games
+- 🌱 Currently learning **Python**, **JavaScript** and **AI/ML fundamentals**
+- 💬 Ask me about browser games, Three.js, or getting started with coding
+- 📫 Reach me at **team4evagames@outlook.com**
+- 📸 Instagram: [@4eva.aman](https://instagram.com/4eva.aman)
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-team4evagames%40outlook.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:team4evagames@outlook.com)
+[![Instagram](https://img.shields.io/badge/Instagram-%404eva.aman-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/4eva.aman)
+[![GitHub](https://img.shields.io/badge/GitHub-amanyadav51-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amanyadav51)
+
+</div>
+
+## 🧰 Tech Stack
+
+<div align="center">
+
+![Skills](https://skillicons.dev/icons?i=python,js,html,css,threejs,git,github,vscode&perline=8)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
+</div>
+
+## 📌 Featured Projects
+
+<div align="center">
+
+[![Shift Timing Trainer](https://github-readme-stats.vercel.app/api/pin/?username=amanyadav51&repo=shift-timing-trainer&theme=tokyonight&hide_border=true)](https://github.com/amanyadav51/shift-timing-trainer)
+
+</div>
+
+### 🏎️ [Shift Timing Trainer](https://github.com/amanyadav51/shift-timing-trainer)
+An open-source drag-racing shift timing trainer. Watch the RPM sweep, hit **SHIFT** in the perfect zone, and build your streak — pure HTML/CSS/JS, no dependencies.
+**▶️ [Play it live](https://amanyadav51.github.io/shift-timing-trainer/)**
+
+### 🎮 Shift Legends — by 4eva Games
+A portrait drag-racing game against AI opponents: launch control, perfect-moment gear shifts across 8 gears, 20 levels, 12 cars, tuning and a full paint shop. Built with Three.js. *(In development — submitted for publishing review.)*
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![Aman's GitHub stats](https://github-readme-stats.vercel.app/api?username=amanyadav51&show_icons=true&theme=tokyonight&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amanyadav51&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=amanyadav51&theme=tokyonight&hide_border=true)
+
+![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=amanyadav51&theme=tokyo-night&hide_border=true&area=true)
+
+</div>
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+![Trophies](https://github-profile-trophy.vercel.app/?username=amanyadav51&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=6)
+
+</div>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+![Snake animation](https://raw.githubusercontent.com/amanyadav51/amanyadav51/output/github-contribution-grid-snake-dark.svg)
+
+</div>
+
+## 💭 Random Dev Quote
+
+<div align="center">
+
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+
+⭐ *Building in public, one project at a time.*
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer)
+
+</div>
