@@ -17,7 +17,7 @@
 ## 🚀 About Me
 
 - 🎓 Student at **GL Bajaj Institute of Management**, exploring **AI & Machine Learning**
-- 🎮 Indie game developer — creator of **Shift Legends**, a portrait drag-racing game built with Three.js (20 levels, perfect-shift gameplay, car tuning & paint shop)
+- 🎮 Indie game developer — creator of **Shift Legends** by **4eva Games**: a drag-racing game on web (Three.js — 20 levels, 12 cars, tuning & paint shop, submitted to Poki and under review) and a bigger Roblox version in development (Luau — 24 cars, 50 levels, 3 worlds, full customization, boss races, mobile + PC)
 - 🛠️ I build small, useful open-source tools and browser games
 - 🌱 Currently learning **Python**, **JavaScript** and **AI/ML fundamentals**
 - 💬 Ask me about browser games, Three.js, or getting started with coding
@@ -64,7 +64,11 @@ An open-source drag-racing shift timing trainer. Watch the RPM sweep, hit **SHIF
 **▶️ [Play it live](https://amanyadav51.github.io/shift-timing-trainer/)** <h3>⌨️ <a href="https://github.com/amanyadav51/typing-speed-arena">Typing Speed Arena</a></h3> An open-source typing speed test by 4eva Games — measure your WPM and accuracy in 30 or 60 seconds, pure HTML/CSS/JS, no dependencies. <br><strong>▶️ <a href="https://amanyadav51.github.io/typing-speed-arena/">Play it live</a></strong>
 
 ### 🎮 Shift Legends — by 4eva Games
-A portrait drag-racing game against AI opponents: launch control, perfect-moment gear shifts across 8 gears, 20 levels, 12 cars, tuning and a full paint shop. Built with Three.js. *(In development — submitted for publishing review.)*
+A drag-racing game built around one skill: shifting at the perfect RPM moment. Launch on green, nail all 7 shifts across 8 gears, and outrun AI rivals.
+
+- **Web version (Three.js):** portrait drag racing, 20 levels, 12 fictional cars, tuning and a full paint shop, cinematic intro. Submitted to Poki on 30 Dec 2026 — currently under review.
+- **Roblox version (Luau):** 24 fictional cars, 50 levels across 3 worlds, full customization (paint, rims, body kit, underglow, custom plates), boss races, daily rewards, crates, lucky wheel, redeem codes, championship / endless / reaction modes, gamepasses and coin packs ready to activate, mobile + PC controls. Publishing soon.
+- **Tech:** Three.js, JavaScript, Luau, Roblox Studio, HTML/CSS
 
 ## 📊 GitHub Stats
 
