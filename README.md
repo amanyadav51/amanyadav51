@@ -1,8 +1,8 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Aman%20Yadav&fontSize=60&animation=fadeIn&fontAlignY=38&desc=BCA%20Student%20-%20AI%20and%20ML%20Enthusiast%20-%20Indie%20Game%20Developer&descAlignY=58&descSize=16)
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Aman%20Yadav&fontSize=60&animation=fadeIn&fontAlignY=38&desc=Student%20at%20GL%20Bajaj%20Institute%20of%20Management&descAlignY=58&descSize=16)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=36BCF7&center=true&vCenter=true&width=560&lines=BCA+Student;AI+%26+ML+Enthusiast;Indie+Game+Developer;Founder%2C+4eva+Games)](https://github.com/amanyadav51)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=36BCF7&center=true&vCenter=true&width=640&lines=Student+at+GL+Bajaj+Institute+of+Management;AI+%26+ML+Enthusiast;Indie+Game+Developer;Founder%2C+4eva+Games)](https://github.com/amanyadav51)
 
 ![Profile views](https://komarev.com/ghpvc/?username=amanyadav51&label=Profile%20views&color=0e75b6&style=flat)
 ![GitHub followers](https://img.shields.io/github/followers/amanyadav51?label=Followers&style=social)
@@ -16,7 +16,7 @@
 
 ## 🚀 About Me
 
-- 🎓 BCA student exploring **AI & Machine Learning**
+- 🎓 Student at **GL Bajaj Institute of Management**, exploring **AI & Machine Learning**
 - 🎮 Indie game developer — creator of **Shift Legends**, a portrait drag-racing game built with Three.js (20 levels, perfect-shift gameplay, car tuning & paint shop)
 - 🛠️ I build small, useful open-source tools and browser games
 - 🌱 Currently learning **Python**, **JavaScript** and **AI/ML fundamentals**
